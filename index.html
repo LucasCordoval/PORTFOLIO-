@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Portfólio | Lucas Henrique Cordoval</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lunasima:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1 class="logo">Lucas Cordoval</h1>
+
+        <nav class="navbar" aria-label="Menu principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#educacao">Educação</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button id="dark-mode-toggle" aria-label="Alternar modo claro/escuro"> Modo Escuro
+        </button>
+    </header>
+
+    <main>
+        <section id="inicio" class="intro section">
+            <p class="saudacao">Olá! Eu sou</p>
+            <h2 class="nome">Lucas Henrique Cordoval</h2>
+            <p class="cargo">Desenvolvedor Front-End</p>
+        </section>
+
+        <hr class="linha">
+
+        <section id="sobre" class="sobre section">
+            <div class="container conteudo">
+                <div class="texto">
+                    <h2>Sobre Mim</h2>
+                    <p>
+                        Sou um estudante em busca de oportunidades e experiencias.
+                        Tenho 17 anos, e curso o colegio COTEMIG
+                        Sempre tive interrese na aréa de tecnologia, e agora estou correndo atras dela. Meu objetivo é
+                        evoluir constantemente como profissional de TI.
+                    </p>
+                </div>
+                <div class="imagem">
+                    <img src="eu.jpg" alt="Foto de Lucas Cordoval" id="eu" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <hr class="linha">
+
+        <section id="habilidades" class="habilidades section">
+            <div class="container">
+                <header class="titulo-hab">
+                    <h2>Minhas Habilidades</h2>
+                    <div class="sublinhado"></div>
+                </header>
+
+                <div class="containerhab">
+
+                    <article class="soft-skills card">
+                        <h3>Soft Skills</h3>
+                        <ul>
+                            <li>Trabalho em equipe</li>
+                            <li>Comunicação</li>
+                            <li>Paciência</li>
+                            <li>Organização</li>
+                            <li>Ética Profissional</li>
+                        </ul>
+                    </article>
+
+
+                    <div class="skills-images" aria-label="Linguagens e tecnologias que utilizo">
+                        <figure>
+                            <img src="conjunto-de-iconos-html-css-js-logotipo-desarrollo-web-y-javascript-símbolo-programación-171669655-removebg-preview.png"
+                                alt="Logos das tecnologias HTML, CSS e JavaScript" class="skill-img" width="450"
+                                height="250" loading="lazy">
+                            <figcaption>HTML, CSS e JavaScript</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="csharp_logo-A1aPK2KwgQheB5XW.png" alt="Logotipo da linguagem C#" class="skill-img"
+                                width="450" height="250" loading="lazy">
+                            <figcaption>C#</figcaption>
+                        </figure>
+                    </div>
+
+                    <article class="hard-skills card">
+                        <h3>Hard Skills</h3>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>C#</li>
+                            <li>SQL</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <hr class="linha">
+
+        <section id="projetos" class="projetos section">
+            <div class="container">
+                <h2 class="titulo">Projetos</h2>
+                <div class="grid-projetos">
+                    <article class="card-projeto">
+                        <div class="thumb"></div>
+                        <h3>Projeto 1</h3>
+                        <p>Um site usando HTML e CSS</p>
+                        <button class="btn abrir-modal">Ver Detalhes</button>
+                    </article>
+
+                    <div id="modalProjeto" class="modal">
+                        <div class="modal-content">
+                            <span class="close">&times;</span>
+                            <h2>Projeto 1</h2>
+                            <p>Lorem ipsum dolor sit amet</p>
+                            <a href="https://github.com/LucasCordoval" target="_blank" class="btn">Ver no GitHub</a>
+                        </div>
+                    </div>
+
+                    <article class="card-projeto">
+                        <div class="thumb"></div>
+                        <h3>Projeto 2</h3>
+                        <p>Uma aplicação do C# usando crud</p>
+                        <button class="btn abrir-modal">Ver Detalhes</button>
+                    </article>
+                    <div id="modalProjeto" class="modal">
+                        <div class="modal-content">
+                            <span class="close">&times;</span>
+                            <h2>Book Haven</h2>
+                            <p>Lorem ipsum dolor sit amet</p>
+                            <a href="https://github.com/LucasCordoval" target="_blank" class="btn">Ver no GitHub</a>
+                        </div>
+                    </div>
+
+                    <article class="card-projeto">
+                        <div class="thumb"></div>
+                        <h3>Projeto 3</h3>
+                        <p>Um banco de dados usando SQL</p>
+                        <button class="btn abrir-modal">Ver Detalhes</button>
+                    </article>
+                    <div id="modalProjeto" class="modal">
+                        <div class="modal-content">
+                            <span class="close">&times;</span>
+                            <h2>Book Haven</h2>
+                            <p>Lorem ipsum dolor sit amet</p>
+                            <a href="https://github.com/LucasCordoval" target="_blank" class="btn">Ver no GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="linha">
+
+        <section id="educacao" class="educacao section" aria-labelledby="educacao-titulo">
+            <div class="container">
+                <header>
+                    <h2 class="titulo">Educação</h2>
+                </header>
+
+                <div class="educacao__grid">
+                    <article class="educacao__card educacao__card--cotemig" aria-labelledby="cotemig-titulo">
+                        <div class="educacao__card-content">
+                            <h3 id="cotemig-titulo" class="educacao__instituicao">Cotemig</h3>
+                            <p class="educacao__curso">Técnico em Informática</p>
+                            <p>2024 – 2026</p>
+                            <p>Belo Horizonte - MG</p>
+                        </div>
+                    </article>
+
+                    <article class="educacao__card educacao__card--cna" aria-labelledby="cna-titulo">
+                        <div class="educacao__card-content">
+                            <h3 id="cna-titulo" class="educacao__instituicao">CNA</h3>
+                            <p class="educacao__curso">Curso de Inglês</p>
+                            <p>2015 – 2024</p>
+                            <p>Belo Horizonte - MG</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <hr class="linha">
+
+        <section id="contato" class="contato section">
+            <div class="container">
+                <h2 class="titulo">Entre em Contato</h2>
+                <form class="form-contato" action="#" method="post">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="tel" name="telefone" placeholder="(11) 99999-9999" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <p>&copy; 2025 Lucas Henrique Cordoval — Todos os direitos reservados. <br>(31) 99240-2704
+            lucashenriquecordoval@gmail.com </p>
+    </footer>
+    <script src="javascript.js"></script>
+    <script src="path-to-the-file/splide.min.js"></script>
+
+</body>
+
+</html>
